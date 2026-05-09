@@ -44,7 +44,7 @@
 
 ### **1. Clone the repository**
 ```bash
-git clone [https://github.com/yourusername/news-portal.git](https://github.com/yourusername/news-portal.git)
+git clone [https://github.com/al-Nabil/news-portal](https://github.com/yourusername/news-portal.git)
 cd news-portal
 ```
 
@@ -88,7 +88,7 @@ news-portal/
 │   └── middleware/   # Auth Protection
 ```
 ---
-📝 License
+## 📝 License
 This project is licensed under the MIT License.
-👤 Author
+## 👤 Author
 Md Nabil al Rahman
